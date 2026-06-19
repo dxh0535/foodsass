@@ -1,0 +1,6 @@
+@FoodSaaS.Api_HostAddress = http://localhost:5152
+
+GET {{FoodSaaS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
